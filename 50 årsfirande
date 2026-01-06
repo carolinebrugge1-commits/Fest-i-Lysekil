@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>50-årsfest 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffd1e8);
+      color: #5a2a42;
+      text-align: center;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-weight: normal;
+      margin-top: 0;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 30px;
+      margin-top: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    .highlight {
+      color: #d63384;
+      font-weight: bold;
+    }
+    .info {
+      margin-top: 20px;
+      font-size: 1.1rem;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💗 50 år 2026 💗</h1>
+    <h2>Kom och fira med oss!</h2>
+
+    <div class="card">
+      <p>
+        Vi är <span class="highlight">7 tjejer födda 1976</span>  
+        och år <span class="highlight">2026 fyller vi 50 år</span> 🎉
+      </p>
+
+      <p>
+        Det vill vi fira med en riktigt härlig fest fylld av skratt,
+        minnen och nya äventyr.
+      </p>
+
+      <div class="info">
+        📅 <strong>Lördag 5 september 2026</strong><br>
+        📍 <strong>Lysekil</strong>
+      </div>
+
+      <p style="margin-top:20px;">
+        <strong>Tema:</strong> <span class="highlight">ROSA</span> 💕  
+        <br>
+        (kläder, accessoarer, glitter – allt som känns fest!)
+      </p>
+    </div>
+
+    <div class="footer">
+      Mer information kommer snart 💌
+    </div>
+  </div>
+
+</body>
+</html>
